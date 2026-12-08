@@ -43,10 +43,10 @@
 
 <p align="center">
   <a href="https://github.com/HXHakf/easyeda-schematic-orchestrator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=HXHakf&repo=easyeda-schematic-orchestrator&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="easyeda-schematic-orchestrator" width="49%">
+    <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=HXHakf&repo=easyeda-schematic-orchestrator&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="easyeda-schematic-orchestrator" width="49%">
   </a>
   <a href="https://github.com/HXHakf/hardware-design-workflow">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=HXHakf&repo=hardware-design-workflow&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="hardware-design-workflow" width="49%">
+    <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=HXHakf&repo=hardware-design-workflow&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="hardware-design-workflow" width="49%">
   </a>
 </p>
 
@@ -71,8 +71,8 @@
 ## GitHub 统计
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HXHakf&show_icons=true&include_all_commits=true&count_private=true&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="GitHub stats" height="180">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HXHakf&layout=compact&langs_count=8&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="Top languages" height="180">
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=HXHakf&show_icons=true&include_all_commits=true&count_private=true&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="GitHub stats" height="180">
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=HXHakf&layout=compact&langs_count=8&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="Top languages" height="180">
 </p>
 
 <p align="center">
