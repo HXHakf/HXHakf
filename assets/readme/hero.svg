@@ -1,1 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc"><title id="title">XingHua He</title><desc id="desc">嵌入式开发与硬件设计。项目涉及 ESP-IDF、STM32、嘉立创 EDA 与 KiCad。</desc><rect width="1200" height="320" rx="18" fill="#162823"/><path d="M696 53V265" stroke="#60766d" stroke-width="2"/><path d="M737 89h32m-16 0v151m0-51h16m-16-50h16m-16 101h16" stroke="#779487" stroke-width="2" fill="none"/><g fill="#cede93"><circle cx="753" cy="89" r="4"/><circle cx="753" cy="139" r="4"/><circle cx="753" cy="189" r="4"/><circle cx="753" cy="240" r="4"/></g><text x="65" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="23" font-weight="500" fill="#dbe893">HXHAKF · EMBEDDED SYSTEMS</text><text x="59" y="179" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, sans-serif" font-size="91" font-weight="650" fill="#faf8ea">XingHua He</text><text x="65" y="249" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, sans-serif" font-size="41" font-weight="540" fill="#d8e4db">嵌入式开发与硬件设计</text><text x="786" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="29" font-weight="500" fill="#edf1e0">ESP-IDF</text><text x="786" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="29" font-weight="500" fill="#edf1e0">STM32 / RT-Thread</text><text x="786" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="29" font-weight="500" fill="#edf1e0">EasyEDA Pro</text><text x="786" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="29" font-weight="500" fill="#edf1e0">KiCad</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="382" viewBox="0 0 1200 382" role="img" aria-labelledby="title desc">
+  <title id="title">XingHua He · HXHakf</title>
+  <desc id="desc">Portfolio for embedded firmware, electronics design and engineering automation.</desc>
+  <rect width="1200" height="382" rx="28" fill="#132A27"/>
+  <path d="M64 76H120 M64 302H1136" fill="none" stroke="#53786E" stroke-width="2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Segoe UI, Microsoft YaHei, sans-serif">
+    <text x="64" y="181" fill="#FCF5E7" font-family="Georgia, Times New Roman, serif" font-size="84" font-weight="700" letter-spacing="-2">XingHua He</text>
+    <text x="68" y="243" fill="#D0E7DA" font-size="42" font-weight="650">嵌入式开发与硬件设计</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#EEC39A">
+    <text x="135" y="85" letter-spacing="3">HXHakf</text>
+    <text x="66" y="346" fill="#B1CCC1" letter-spacing="0">ESP32  /  STM32  /  EasyEDA Pro</text>
+  </g>
+  <g transform="translate(750 47)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 20H350L386 56V227H16Z" fill="#193934" stroke="#608B7C" stroke-width="2"/>
+    <circle cx="44" cy="48" r="9" stroke="#EEC39A" stroke-width="3"/>
+    <circle cx="358" cy="197" r="9" stroke="#EEC39A" stroke-width="3"/>
+    <path d="M42 120H100L124 96H148 M42 152H112L136 128H148 M42 184H116L140 160H148" stroke="#94C8B5" stroke-width="4"/>
+    <path d="M264 96H290L316 70H350 M264 128H310L332 105H350 M264 160H323L347 139" stroke="#EEC39A" stroke-width="4"/>
+    <rect x="148" y="77" width="116" height="103" rx="7" fill="#12302A" stroke="#B1CCC1" stroke-width="2"/>
+    <path d="M172 77V65 M196 77V65 M220 77V65 M244 77V65 M172 180V193 M196 180V193 M220 180V193 M244 180V193" stroke="#EEC39A" stroke-width="4"/>
+    <path d="M194 109L179 128L194 147 M222 109L237 128L222 147" stroke="#B1E4CD" stroke-width="5"/>
+    <path d="M37 115H44V125H37Z M37 147H44V157H37Z M37 179H44V189H37Z M350 64H360V75H350Z M350 100H360V111H350Z M344 134H354V144H344Z" fill="#EEC39A" stroke="none"/>
+  </g>
+</svg>
