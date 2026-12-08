@@ -42,9 +42,6 @@
 ## 公开项目
 
 <p align="center">
-  <a href="https://github.com/HXHakf/easyeda-schematic-orchestrator">
-    <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=HXHakf&repo=easyeda-schematic-orchestrator&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="easyeda-schematic-orchestrator" width="49%">
-  </a>
   <a href="https://github.com/HXHakf/hardware-design-workflow">
     <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=HXHakf&repo=hardware-design-workflow&bg_color=162823&title_color=dbe893&text_color=faf8ea&icon_color=dbe893&border_color=60766d&hide_border=false" alt="hardware-design-workflow" width="49%">
   </a>
@@ -52,8 +49,7 @@
 
 | 仓库 | 做什么 | 关键词 |
 | --- | --- | --- |
-| **[easyeda-schematic-orchestrator](https://github.com/HXHakf/easyeda-schematic-orchestrator)** | 把功能需求整理成可确认的电路方案，在嘉立创 EDA 专业版完成绘图、保存重开与逐脚回读。 | `原理图` `AI Skill` `证据交付` |
-| **[hardware-design-workflow](https://github.com/HXHakf/hardware-design-workflow)** | 五阶段硬件工作流：需求、选型、原理图、PCB 双预览、布线与打样预检，含 70 项离线回归。 | `PCB` `布局预览` `物理场` |
+| **[hardware-design-workflow](https://github.com/HXHakf/hardware-design-workflow)** | 嘉立创 EDA 专业版五阶段工作流，覆盖需求、选型、原理图、PCB 2D／3D 布局预览和 PCB Layout。 | `AI Skill` `原理图` `PCB` |
 | **[Project_GC_V6.0](https://github.com/HXHakf/Project_GC_V6.0)** | STM32F407VETx + RT-Thread 工创项目固件，含串口、PID、舵机、步进电机与视觉线程。 | `STM32` `RT-Thread` `固件` |
 
 ## 硬件工作流
