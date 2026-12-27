@@ -1,25 +1,25 @@
-# ![XingHua He · HXHakf，嵌入式开发与硬件设计](assets/readme/hero.svg)
+![XingHua He · HXHakf | 嵌入式开发、硬件设计与 AI 工具](assets/readme/profile.webp)
 
-我做嵌入式固件和硬件设计，也写工具把反复做的工程检查自动化。这里收录目前公开的项目。
+我做物联网设备，也写开发工具。从电路板和整机结构，到设备固件、屏幕交互和桌面端应用，我都参与设计和调试。
 
-## 公开项目
+## 硬件设计与低功耗设备
 
-### 嘉立创 EDA 五阶段工作流
+给墨水屏相框设计主板时，我需要兼顾功耗、接口位置和装配空间。联网版用单节锂电，离线版用四节 AAA，两版共用一块双层板。
 
-从需求、已有 BOM 或图纸接手，沿着器件选型、原理图、PCB 布局预览和写回走。每个阶段都说明下一步需要的文件和核对项。合成板示例可以在本地试排。
+**[BoardTrace · 板迹](https://github.com/HXHakf/hardware-design-workflow)** 是我为嘉立创 EDA 专业版做的 AI 硬件设计工作流，涵盖器件选型、原理图、PCB 布局布线和打样前检查。
 
-[查看五阶段工作流](https://github.com/HXHakf/hardware-design-workflow)
+[旋转 PCB](https://hxhakf.github.io/hardware-design-workflow/?lang=zh)　·　[看原理图](https://hxhakf.github.io/hardware-design-workflow/explore.html)　·　[安装指南](https://github.com/HXHakf/hardware-design-workflow#安装与使用)
 
-### STM32 工创项目固件
+## AI 与工程自动化
 
-用 STM32F407VETx 和 RT-Thread 组织串口、PID、舵机、步进电机和视觉线程。仓库可以按模块查阅固件实现。
+我用 Python 核对原理图、网表和物料清单，也把分散在不同项目里的检查方法整理成 AI 助手能复用的工具。
 
-[查看 Project_GC_V6.0](https://github.com/HXHakf/Project_GC_V6.0)
+**[AI Hub · AI 工作中枢](docs/ai-hub.md)** 让不同助手共用规则、技能和工作流，按项目和分支找回上次的改动、验证结果和下一步。
 
-## 我关注的工程问题
+[中枢设计](docs/ai-hub.md)　·　[接续示例](docs/ai-hub.md#接续示例)　·　[交接模板](docs/ai-hub.md#交接模板)
 
-- **嵌入式固件** · 用 C/C++ 开发 STM32 和 ESP32 外设驱动，调试 RTOS 任务与通信。
-- **硬件设计** · 核对器件工况、原理图逐脚连接、PCB 位置和制造文件。
-- **工程自动化** · 用 Python 和 Agent Skills 组织检查结果，让同版图纸、BOM 与固件接口更容易对照。
+## 嵌入式开发与设备交互
 
-项目问题可以在对应仓库的 Issues 交流。
+我用 C/C++ 开发 ESP32 和 STM32 固件，处理传感器数据、屏幕显示、触控和语音交互，也写设备与电脑之间的通信程序。
+
+**[STM32 工创项目固件](https://github.com/HXHakf/Project_GC_V6.0)** 面向 STM32F407，用 RT-Thread 将串口通信、视觉处理、PID 控制和电机驱动拆成独立任务。

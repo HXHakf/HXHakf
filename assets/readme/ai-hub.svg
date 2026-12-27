@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">AI Hub · 共享规则、项目接续与版本恢复</title>
+  <desc id="desc">在不同助手之间共用规则和技能，按项目记录分支、进度和待办，恢复时核对源码、产物和验证记录。</desc>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#103031"/><stop offset="1" stop-color="#0a2022"/></linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.15" fill="#38736b"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect x="12" y="10" width="385" height="300" fill="url(#dots)" opacity=".8"/>
+  <g id="ai-hub" transform="translate(207 164) scale(1.08)" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <!-- Shared knowledge, project handover and task rules. -->
+    <path id="plate" d="M-138 -8L-33 -72Q-21 -79 -6 -74L134 -19Q148 -14 138 -7L31 60Q21 67 8 62L-135 7Q-151 1 -138 -8Z"/>
+    <linearGradient id="sheet" x1=".06" y1="1" x2="1" y2=".1">
+      <stop stop-color="#22564c"/><stop offset="1" stop-color="#103e39"/>
+    </linearGradient>
+    <linearGradient id="hub-gold" x1=".2" y1=".1" x2=".9" y2=".8">
+      <stop stop-color="#ffe5a4"/><stop offset="1" stop-color="#dfa454"/>
+    </linearGradient>
+    <g id="binding">
+      <path d="M-144 -1V7Q-144 12 -135 15L8 70Q21 75 31 68L139 1Q144 -2 142 -11L31 60Q21 66 8 62L-135 7Q-144 4 -144 -1Z" fill="currentColor"/>
+      <path d="M-142 9L8 68Q18 72 30 66L142 -4" fill="none" stroke="#b1ecdc" opacity=".4" stroke-width="1.35"/>
+    </g>
+    <g id="hub-port">
+      <ellipse rx="13" ry="7" fill="#0c2c2e" stroke="currentColor" stroke-width="2.4"/>
+      <ellipse rx="5" ry="2.6" fill="currentColor"/>
+    </g>
+  </defs>
+  <use xlink:href="#plate" y="55" fill="#020908" opacity=".35"/>
+  <g transform="translate(0 42)">
+    <use xlink:href="#binding" color="#28587a"/>
+    <use xlink:href="#plate" fill="#153c55" stroke="#8bcaf2" stroke-width="1.45"/>
+    <path d="M-106 5L-32 34L-5 34M78 10L115 -12" fill="none" stroke="#77bce0" stroke-width="2"/>
+    <g transform="translate(-83 29) skewY(21)" fill="#9fdfff"><rect width="16" height="4" rx="2"/><rect x="21" width="6" height="4" rx="2"/></g>
+  </g>
+  <g transform="translate(0 0)">
+    <use xlink:href="#binding" color="#9f7137"/>
+    <use xlink:href="#plate" fill="#4b4330" stroke="#fbd38e" stroke-width="1.45"/>
+    <path d="M-106 5L-32 34L-5 34M78 10L115 -12" fill="none" stroke="#eaca91" stroke-width="2"/>
+    <g transform="translate(-83 29) skewY(21)" fill="#ffe4ac"><rect width="16" height="4" rx="2"/><rect x="21" width="6" height="4" rx="2"/></g>
+  </g>
+  <g transform="translate(0 -42)">
+    <use xlink:href="#binding" color="#357b66"/>
+    <use xlink:href="#plate" fill="url(#sheet)" stroke="#8aeac6" stroke-width="1.6"/>
+    <g fill="none" stroke-width="3.7">
+      <path d="M-87 -9L-59 2L-28 2L27 -30L65 -30M-11 -14L-31 -24V-43" stroke="#87ecc6"/>
+      <path d="M-11 -3L-33 -3L-60 -14L-80 -14M-6 -4L31 11L54 11L81 -5" stroke="#77c7ef"/>
+      <path d="M-59 16L-27 16L0 -2M-1 -2L-1 15L29 28" stroke="#ffd68d"/>
+    </g>
+    <g color="#77e8bf"><use xlink:href="#hub-port" x="-31" y="-43"/><use xlink:href="#hub-port" x="63" y="-30"/></g>
+    <g color="#83caf3"><use xlink:href="#hub-port" x="-80" y="-14"/><use xlink:href="#hub-port" x="81" y="-5"/></g>
+    <g color="#ffcf7c"><use xlink:href="#hub-port" x="-58" y="16"/><use xlink:href="#hub-port" x="29" y="28"/></g>
+    <path d="M-30 -12L-4 -23L26 -12V-1L0 14L-30 3Z" fill="#2a9680"/>
+    <path d="M-30 -12L-4 -27L26 -15L0 1Z" fill="#91f5cc" stroke="#c1f9d2" stroke-width="1.5"/>
+    <path d="M-13 -13L-3 -19L9 -15L-1 -8Z" fill="#0c4b3b"/>
+    <g transform="translate(-83 29) skewY(21)" fill="#a7efcc"><rect width="16" height="4" rx="2"/><rect x="21" width="6" height="4" rx="2"/></g>
+  </g>
+  <path d="M-117 21V50M113 12V41M-117 -21V8M113 -30V-1" stroke="#fcda91" fill="none" stroke-width="1.2" stroke-dasharray="3 6"/>
+</g>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" font-weight="640" font-size="42">
+    <g fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M331 104H390L431 63H467" stroke="#89efc0"/>
+      <path d="M349 160H467" stroke="#ffcd83"/>
+      <path d="M331 222H393L428 257H467" stroke="#8ad1ff"/>
+    </g>
+    <g fill="#89efc0"><circle cx="467" cy="63" r="6"/><text x="500" y="77">共享规则</text></g>
+    <g fill="#ffcd83"><circle cx="467" cy="160" r="6"/><text x="500" y="174">项目接续</text></g>
+    <g fill="#8ad1ff"><circle cx="467" cy="257" r="6"/><text x="500" y="271">版本恢复</text></g>
+    <g fill="#e5f5ed" font-weight="500" font-size="35">
+      <text x="740" y="75">工作习惯、技能与流程</text>
+      <text x="740" y="172">分支、改动与待办</text>
+      <text x="740" y="269">源码、产物与验证记录</text>
+    </g>
+  </g>
+</svg>
